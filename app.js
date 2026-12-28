@@ -4,6 +4,10 @@
   var ua = navigator.userAgent || '';
   var platform = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document) ? 'ios' : /Android/i.test(ua) ? 'android' : 'desktop';
   document.documentElement.setAttribute('data-platform', platform);
+  // On a phone, the button in the bar goes straight to that phone's store.
+  var store = document.querySelector('[data-store="' + platform + '"]');
+  var get = document.querySelector('[data-get-app]');
+  if (store && get) get.href = store.href;
   document.querySelectorAll('[data-store-buttons]').forEach(function (row) {
     if (platform === 'desktop') return;
     var mine = row.querySelector('[data-store="' + platform + '"]');

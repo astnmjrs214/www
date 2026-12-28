@@ -23,14 +23,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=2">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap top-in">
     <a class="logo" href="/" aria-label="Music Mergers home"><img src="/mark.svg" alt="" width="62" height="20"><span>Music Mergers</span></a>
-    <a class="btn btn-primary btn-sm" href="#get-the-app">Get the app</a>
+    <a class="btn btn-primary btn-sm" data-get-app href="#get-the-app">Get the app</a>
   </div>
 </header>
 
@@ -41,9 +41,18 @@
         <p class="eyebrow">For artists, songwriters, producers and A&amp;Rs</p>
         <h1>Where independent talent meets <span class="gold">industry opportunity.</span></h1>
         <p class="lead">Release unlimited music with a marketing team behind it, get heard by vetted A&amp;Rs, and keep what you make.</p>
-        <div class="buttons" data-store-buttons>
-          <a class="btn btn-primary" data-store="ios" href="https://apps.apple.com/us/app/musicmergers/id6805551376" target="_blank" rel="noopener">App Store <small>iPhone and iPad</small></a>
-          <a class="btn btn-ghost" data-store="android" href="https://play.google.com/store/apps/details?id=com.musicmergers.app" target="_blank" rel="noopener">Google Play <small>Android</small></a>
+        <div class="get" id="get-the-app">
+          <div class="qrs">
+            <div class="qr"><img src="/qr-ios.svg" alt="QR code for the App Store" width="116" height="116"><span>iPhone</span></div>
+            <div class="qr"><img src="/qr-android.svg" alt="QR code for Google Play" width="116" height="116"><span>Android</span></div>
+          </div>
+          <div class="get-side">
+            <p class="scan">Scan with your phone camera to download, or use the buttons.</p>
+            <div class="buttons" data-store-buttons>
+              <a class="btn btn-primary" data-store="ios" href="https://apps.apple.com/us/app/musicmergers/id6805551376" target="_blank" rel="noopener">App Store <small>iPhone and iPad</small></a>
+              <a class="btn btn-ghost" data-store="android" href="https://play.google.com/store/apps/details?id=com.musicmergers.app" target="_blank" rel="noopener">Google Play <small>Android</small></a>
+            </div>
+          </div>
         </div>
         <p class="fine">Free to download. Membership from $9.99 a month.</p>
       </div>
@@ -135,16 +144,11 @@
     </div>
   </section>
 
-  <section class="band download" id="get-the-app">
+  <section class="band download">
     <div class="wrap">
       <p class="eyebrow">Get the app</p>
       <h2>Your next release starts here.</h2>
-      <p class="lead on-desktop">Scan with your phone camera, or use the buttons.</p>
-      <p class="lead on-phone">Free to download on iPhone, iPad and Android.</p>
-      <div class="qrs">
-        <div class="qr"><img src="/qr-ios.svg" alt="QR code for the App Store" width="150" height="150"><span>iPhone</span></div>
-        <div class="qr"><img src="/qr-android.svg" alt="QR code for Google Play" width="150" height="150"><span>Android</span></div>
-      </div>
+      <p class="lead">Free to download on iPhone, iPad and Android.</p>
       <div class="buttons" data-store-buttons>
         <a class="btn btn-primary" data-store="ios" href="https://apps.apple.com/us/app/musicmergers/id6805551376" target="_blank" rel="noopener">App Store <small>iPhone and iPad</small></a>
         <a class="btn btn-ghost" data-store="android" href="https://play.google.com/store/apps/details?id=com.musicmergers.app" target="_blank" rel="noopener">Google Play <small>Android</small></a>
@@ -172,6 +176,6 @@
   </div>
 </footer>
 
-<script src="/app.js"></script>
+<script src="/app.js?v=2"></script>
 </body>
 </html>
